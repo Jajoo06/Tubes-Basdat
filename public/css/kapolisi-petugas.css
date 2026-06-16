@@ -1,0 +1,42 @@
+.page-header{
+    margin-bottom:30px;
+}
+
+.page-title{
+    font-size:34px;
+    font-weight:700;
+}
+
+.page-subtitle{
+    color:#6B7280;
+}
+
+.card-table{
+    background:#fff;
+    border-radius:16px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+}
+
+.progress-bar{
+    width:120px;
+    height:10px;
+    background:#E5E7EB;
+    border-radius:999px;    
+    overflow:hidden;
+}
+
+.progress-fill{
+    height:100%;
+    background:#8e2de2;
+}

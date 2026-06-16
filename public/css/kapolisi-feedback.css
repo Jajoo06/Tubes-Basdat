@@ -1,0 +1,44 @@
+.page-header{
+    margin-bottom:30px;
+}
+
+.page-title{
+    font-size:34px;
+    font-weight:700;
+    color:#1F2937;
+}
+
+.page-subtitle{
+    color:#6B7280;
+}
+
+.card-table{
+    background:white;
+    border-radius:16px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#F9FAFB;
+}
+
+th{
+    padding:15px;
+    text-align:left;
+    color:#374151;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+}
+
+tbody tr:hover{
+    background:#fafafa;
+}

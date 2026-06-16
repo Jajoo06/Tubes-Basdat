@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+:root {
+  --primary-color: #3b5998;
+  --primary-dark: #0a0f1b;
+  --primary-light: #8b9dc3;
+  --accent-color: #f7f7f7;
+  --text-primary: #333;
+  --text-secondary: #666;
+  --text-light: #fff;
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 0;
+  --topbar-height: 60px;
+  --transition-speed: 0.3s;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  overflow-x: hidden;
+  background-color: #f4f6f8;
+
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 260px;
+    height: 100vh;
+    background: linear-gradient(180deg, #8e2de2, #4a00e0);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+    box-shadow:4px 0 20px rgba(0,0,0,.15);
+}
+
+
+.sidebar-header {
+    padding: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.site-title {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.sidebar-content {
+    flex: 1;
+    padding: 20px 0;
+}
+
+.nav-menu {
+    list-style: none;
+}
+
+.nav-item {
+    margin-bottom: 5px;
+}
+
+.nav-link,
+.logout-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 24px;
+    color: #fff;
+    text-decoration: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.nav-link:hover,
+.nav-item.active .nav-link,
+.logout-btn:hover {
+    background: rgba(255,255,255,0.2);
+     border-left:4px solid white;
+}
+
+.sidebar-footer {
+    padding: 15px;
+    font-size: 12px;
+    text-align: center;
+    opacity: 0.8;
+}
+
+
+.content {
+    margin-left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+.title {
+    color: #444;
+    font-weight: bold;
+    position: relative;
+    padding-left: 100px
+}
+
+.report-form {
+    width: 100%;
+    max-width: 650px;
+
+    margin: 0;   /* penting: jangan auto / jangan 500px */
+    
+    background-color: rgba(255, 255, 255, 0.774);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.profile-icon {
+    width: 80px;
+    height: 80px;
+    margin: 4rem auto 1rem;
+}
+
+.profile-icon img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h2 {
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+    display: flex;
+    position: relative;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid #e2e2e2;
+    border-radius: 25px;
+    padding: 0.5rem 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+
+.form-group .icon,
+.form-group .icon_ {
+    color: #999;
+    margin-right: 0.1rem;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    flex: 1;
+    background: none;
+    border: none;
+    color: #333;
+    padding: 0.5rem;
+    outline: none;
+}
+
+.form-group:focus-within {
+    border-color: #8e2de2;
+    box-shadow: 0 0 0 3px rgba(142, 45, 226, 0.15);
+}
+
+.form-group input:focus,
+.form-group select:focus{
+    outline:none;
+    border-color:#8e2de2;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: horizontal;
+    padding-left: 30px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 0.5 rem;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 12px 24px;
+  background-color: #93349c;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #7c2e85;
+}
+
+
+::placeholder {
+    color: #999;
+}
+
+
+
+input[type="file"] {
+    color: #777;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        /* width: 1000%; */
+        padding: 1rem;
+    }
+
+    .main-content {
+        padding: 1rem;
+    }
+
+    .content {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
